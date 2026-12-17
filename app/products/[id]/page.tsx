@@ -46,10 +46,11 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
                     throw new Error("Failed to fetch product")
                 }
                 const data = await response.json()
-                setProduct(data)
+                const fetchedProduct = data.product || data
+                setProduct(fetchedProduct)
                 // Set default selections if available
-                if (data.colors && data.colors.length > 0) setSelectedColor(data.colors[0])
-                if (data.sizes && data.sizes.length > 0) setSelectedSize(data.sizes[0])
+                if (fetchedProduct?.colors && fetchedProduct.colors.length > 0) setSelectedColor(fetchedProduct.colors[0])
+                if (fetchedProduct?.sizes && fetchedProduct.sizes.length > 0) setSelectedSize(fetchedProduct.sizes[0])
             } catch (err) {
                 console.error("Error fetching product:", err)
                 setError("Failed to load product details")
@@ -86,8 +87,8 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
             router.push(`/login?redirect=/products/${id}`)
             return
         }
-        handleAddToCart()
-        router.push("/cart")
+        if (!product) return
+        router.push(`/choose-seller?productId=${product._id}`)
     }
 
     const increaseQuantity = () => {

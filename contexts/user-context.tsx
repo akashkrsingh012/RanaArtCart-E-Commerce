@@ -86,18 +86,18 @@ export function UserProvider({ children }: { children: React.ReactNode }) {
 
     const verify = async () => {
       const accessToken = localStorage.getItem("accessToken")
+      if (!accessToken && !savedUser) {
+        setMounted(true)
+        return
+      }
       try {
         // Try to fetch user with token (if any) or cookies
-        const newUser = await fetchMe(accessToken || undefined)
-
-        // If we got here, session is valid. Update localStorage just in case it was missing
-        if (!accessToken && newUser) {
-          // Note: we don't have the raw string token to put in localStorage if we used cookies. 
-          // That's fine, we will rely on cookies from now on.
-        }
+        await fetchMe(accessToken || undefined)
       } catch (e) {
-        // Only clear if we explicitly had a token that failed, OR if we want to enforce clean state
-        console.warn("Session check failed", e)
+        const message = e instanceof Error ? e.message : ""
+        if (!message.toLowerCase().includes("unauthorized")) {
+          console.warn("Session check failed", e)
+        }
         localStorage.removeItem("accessToken")
         localStorage.removeItem("ranaartcart_user")
         setUser(null)
@@ -158,7 +158,7 @@ export function UserProvider({ children }: { children: React.ReactNode }) {
       email: data.user.email,
       phone: "",
       addresses: [],
-      wishlist: [],
+      wishlist: Array.isArray(data.user.wishlist) ? data.user.wishlist : [],
     }
     setUser(newUser)
     return newUser

@@ -84,7 +84,7 @@ export async function GET(request) {
             return {
                 _id: order._id,
                 orderId: order._id.toString(),
-                userId: order.userId._id || order.userId,
+                userId: order.userId?._id || order.userId || null,
                 userName: order.userId?.name || "Unknown",
                 userEmail: order.userId?.email || "",
                 items: sellerItems,

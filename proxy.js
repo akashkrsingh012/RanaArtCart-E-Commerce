@@ -1,10 +1,10 @@
 import { NextResponse } from "next/server"
 import { jwtVerify } from "jose"
 
-export async function middleware(request) {
+export async function proxy(request) {
   const { pathname } = request.nextUrl
 
-  // Exclude API routes from middleware checks (they handle their own auth)
+  // Exclude API routes from proxy checks (they handle their own auth)
   if (pathname.startsWith("/api/")) {
     return NextResponse.next()
   }
@@ -21,8 +21,8 @@ export async function middleware(request) {
 
   const refreshCookieName = isSellerProtected ? "sellerRefreshToken" : "refreshToken"
   const redirectUrl = isSellerProtected ? "/seller/login" : "/login"
-  const jwtSecretStr = isSellerProtected ? process.env.JWT_SECRET : process.env.JWT_SECRET
-  const jwtRefreshSecretStr = isSellerProtected ? process.env.JWT_REFRESH_SECRET : process.env.JWT_REFRESH_SECRET
+  const jwtSecretStr = process.env.JWT_SECRET
+  const jwtRefreshSecretStr = process.env.JWT_REFRESH_SECRET
 
   const jwtSecret = new TextEncoder().encode(jwtSecretStr)
   const jwtRefreshSecret = new TextEncoder().encode(jwtRefreshSecretStr)
@@ -46,7 +46,7 @@ export async function middleware(request) {
       response.headers.set("x-user-id", payload.sub || "")
       return response
     } catch (error) {
-      console.error("Middleware refreshToken verification failed", error)
+      console.error("Proxy refreshToken verification failed", error)
       // Fall through to check accessToken
     }
   }
@@ -62,7 +62,7 @@ export async function middleware(request) {
       response.headers.set("x-user-id", payload.sub || "")
       return response
     } catch (error) {
-      console.error("Middleware accessToken verification failed", error)
+      console.error("Proxy accessToken verification failed", error)
       // Fall through to redirect
     }
   }
@@ -74,6 +74,3 @@ export async function middleware(request) {
 export const config = {
   matcher: ["/private/:path*", "/seller/:path*"],
 }
-
-
-

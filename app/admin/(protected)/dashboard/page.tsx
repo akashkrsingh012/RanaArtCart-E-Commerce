@@ -3,10 +3,22 @@
 import { useEffect, useState } from "react"
 import { Check, X, Store, AlertCircle } from "lucide-react"
 
+interface Seller {
+  id: string
+  name: string
+  email: string
+  phone: string
+  businessName: string
+  businessDescription: string
+  category: string
+  isApproved: boolean
+  createdAt: string
+}
+
 export default function AdminDashboardPage() {
-  const [sellers, setSellers] = useState([])
+  const [sellers, setSellers] = useState<Seller[]>([])
   const [loading, setLoading] = useState(true)
-  const [activeTab, setActiveTab] = useState("pending") // pending | approved
+  const [activeTab, setActiveTab] = useState<"pending" | "approved">("pending") // pending | approved
 
   useEffect(() => {
     fetchSellers()
@@ -26,7 +38,7 @@ export default function AdminDashboardPage() {
     }
   }
 
-  const handleAction = async (sellerId, action) => {
+  const handleAction = async (sellerId: string, action: "approve" | "reject") => {
     try {
       const res = await fetch("/api/admin/sellers", {
         method: "PUT",

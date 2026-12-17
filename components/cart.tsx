@@ -131,10 +131,10 @@ export default function Cart({ onClose }: CartProps) {
           <div className="flex gap-1">
             <div className={`flex-1 h-1 rounded-full ${checkoutStep === "cart" ? "bg-primary" : "bg-muted"}`} />
             <div
-              className={`flex-1 h-1 rounded-full ${["shipping", "payment", "confirmation"].includes(checkoutStep) ? "bg-primary" : "bg-muted"}`}
+              className={`flex-1 h-1 rounded-full ${checkoutStep === "shipping" || checkoutStep === "payment" ? "bg-primary" : "bg-muted"}`}
             />
             <div
-              className={`flex-1 h-1 rounded-full ${checkoutStep === "payment" || checkoutStep === "confirmation" ? "bg-primary" : "bg-muted"}`}
+              className={`flex-1 h-1 rounded-full ${checkoutStep === "payment" ? "bg-primary" : "bg-muted"}`}
             />
           </div>
         </div>
