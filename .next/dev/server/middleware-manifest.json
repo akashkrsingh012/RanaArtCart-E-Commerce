@@ -3,9 +3,9 @@
   "middleware": {
     "/": {
       "files": [
-        "server/edge/chunks/handmade-arts-e-commerce_9f16e638._.js",
-        "server/edge/chunks/[root-of-the-server]__20faa306._.js",
-        "server/edge/chunks/turbopack-handmade-arts-e-commerce_edge-wrapper_c48cad0c.js"
+        "server/edge/chunks/Downloads_handmade-arts-e-commerce_df1b26d5._.js",
+        "server/edge/chunks/[root-of-the-server]__c5a4f3d0._.js",
+        "server/edge/chunks/turbopack-Downloads_handmade-arts-e-commerce_edge-wrapper_bac17760.js"
       ],
       "name": "middleware",
       "page": "/",
@@ -24,9 +24,9 @@
       "env": {
         "__NEXT_BUILD_ID": "development",
         "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "Py/xeRBXGc6nD9lRrvFWDXg0SvoQWulvwW1fk0iuZj0=",
-        "__NEXT_PREVIEW_MODE_ID": "0c9c83ad297f8ae470d0b5226679e259",
-        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "8b9e3fa07120d6f464a07994851e2aa2ce904d3a1bcb997b0b344502f8e08f7f",
-        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "0330a48fbc5a90915cb19ff477a44fadf283c7ec31a2bf71de6e7148c24b8ed0"
+        "__NEXT_PREVIEW_MODE_ID": "a1b8583460c8a2b6cbb573df0ae1532a",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "ca2afb4b7f714db9509ac610a2bf67209a10415e477fdc679dab4b1922e47321",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "6ab9d45773bb953a410a141cdef511955fb7d73bc57bd9614bc6d0278a99752b"
       }
     }
   },
