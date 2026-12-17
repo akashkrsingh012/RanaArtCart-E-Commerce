@@ -23,7 +23,7 @@ export async function GET() {
     const payload = jwt.verify(token, process.env.JWT_SECRET)
 
     await connectToDatabase()
-    const user = await User.findById(payload.sub).select("name email wishlist")
+    const user = await User.findById(payload.sub).select("name email phone wishlist")
 
     if (!user) {
       return NextResponse.json({ error: "User not found." }, { status: 404 })
@@ -34,6 +34,7 @@ export async function GET() {
         id: user._id.toString(),
         name: user.name,
         email: user.email,
+        phone: user.phone || "", // Include the phone number in the response
         wishlist: user.wishlist || [],
       },
     })

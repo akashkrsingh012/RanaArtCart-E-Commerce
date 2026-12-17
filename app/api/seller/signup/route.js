@@ -3,7 +3,7 @@ export const dynamic = "force-dynamic"
 import { cookies } from "next/headers"
 import { NextResponse } from "next/server"
 
-import { connectToDatabase } from "@/lib/mongodb"
+import { connectToDatabase, getDatabaseError } from "@/lib/mongodb"
 import Seller from "@/models/Seller"
 import { hashPassword, createAccessToken, createRefreshToken } from "@/lib/auth"
 
@@ -43,7 +43,8 @@ export async function POST(request) {
     return NextResponse.json({ success: true }, { status: 201 })
   } catch (error) {
     console.error("Seller signup failed", error)
-    return NextResponse.json({ error: error instanceof Error ? error.message : "Signup failed." }, { status: 500 })
+    const dbError = getDatabaseError(error)
+    return NextResponse.json({ error: dbError.message }, { status: dbError.status })
   }
 }
 

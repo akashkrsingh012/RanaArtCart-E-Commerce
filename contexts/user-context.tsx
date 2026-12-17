@@ -156,7 +156,7 @@ export function UserProvider({ children }: { children: React.ReactNode }) {
       id: data.user.id,
       name: data.user.name,
       email: data.user.email,
-      phone: "",
+      phone: data.user.phone || "",
       addresses: [],
       wishlist: Array.isArray(data.user.wishlist) ? data.user.wishlist : [],
     }
