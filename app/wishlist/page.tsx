@@ -65,8 +65,8 @@ export default function WishlistPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <div className="max-w-6xl mx-auto px-4 py-12">
-        <h1 className="text-3xl font-bold text-foreground mb-8">My Wishlist</h1>
+      <div className="max-w-6xl mx-auto px-4 py-6 sm:py-12">
+        <h1 className="text-2xl sm:text-3xl font-bold text-foreground mb-6 sm:mb-8">My Wishlist</h1>
 
         {loading ? (
           <div className="flex justify-center p-12">Loading...</div>

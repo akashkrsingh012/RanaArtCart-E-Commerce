@@ -7,13 +7,17 @@ import { useRouter } from "next/navigation"
 import { useUser } from "@/contexts/user-context"
 import Link from "next/link"
 import { useSeller } from "@/contexts/seller-context"
+import { Loader2 } from "lucide-react"
 
 export default function LoginPage() {
   const router = useRouter()
   const { login: loginUser } = useUser()
-  const { loginSeller } = useSeller() // Add this import
+  const { loginSeller } = useSeller()
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
+  const [otp, setOtp] = useState("")
+  const [step, setStep] = useState<"login" | "otp">("login")
+  const [loading, setLoading] = useState(false)
   const [error, setError] = useState("")
   const [isSeller, setIsSeller] = useState(false)
 
@@ -24,20 +28,42 @@ export default function LoginPage() {
       return
     }
 
-    // Clear previous errors
     setError("")
+    setLoading(true)
 
     try {
-      if (isSeller) {
-        await loginSeller(email, password)
-        router.push("/seller/dashboard")
+      if (step === "login") {
+        // Step 1: Validate credentials & send OTP (for both user & seller)
+        const endpoint = isSeller ? "/api/auth/seller/login/otp" : "/api/auth/login/otp"
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password }),
+        })
+
+        const data = await res.json()
+        if (!res.ok) throw new Error(data.error || "Failed to send OTP")
+
+        setStep("otp")
       } else {
-        await loginUser(email, password)
-        router.push("/")
+        // Step 2: Verify OTP
+        const endpoint = isSeller ? "/api/auth/seller/login/verify" : "/api/auth/login/verify"
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, otp }),
+        })
+
+        const data = await res.json()
+        if (!res.ok) throw new Error(data.error || "Invalid OTP")
+
+        window.location.href = isSeller ? "/seller/dashboard" : "/"
       }
     } catch (err) {
-      const message = err instanceof Error ? err.message : "Login failed"
+      const message = err instanceof Error ? err.message : "Action failed"
       setError(message)
+    } finally {
+      setLoading(false)
     }
   }
 
@@ -59,12 +85,17 @@ export default function LoginPage() {
             <div className="bg-red-50 border border-red-200 text-red-700 px-3 py-2 rounded-lg text-sm">{error}</div>
           )}
 
-          <div className="flex items-center space-x-2 mb-4">
+          <div className="flex items-center space-x-2">
             <input
               type="checkbox"
               id="isSeller"
               checked={isSeller}
-              onChange={(e) => setIsSeller(e.target.checked)}
+              onChange={(e) => {
+                setIsSeller(e.target.checked)
+                setStep("login")
+                setOtp("")
+                setError("")
+              }}
               className="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary"
             />
             <label htmlFor="isSeller" className="text-sm font-medium text-foreground cursor-pointer select-none">
@@ -72,33 +103,80 @@ export default function LoginPage() {
             </label>
           </div>
 
+          {/* Email Field */}
           <div>
             <label className="block text-sm font-semibold text-foreground mb-2">Email</label>
             <input
               type="email"
               value={email}
+              disabled={loading || step === "otp"}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full px-4 py-2 bg-input text-foreground placeholder-muted-foreground rounded-lg border border-border focus:outline-none focus:ring-2 focus:ring-primary"
+              className="w-full px-4 py-2 bg-input text-foreground placeholder-muted-foreground rounded-lg border border-border focus:outline-none focus:ring-2 focus:ring-primary disabled:opacity-50"
               placeholder={isSeller ? "seller@example.com" : "your@email.com"}
             />
           </div>
 
-          <div>
-            <label className="block text-sm font-semibold text-foreground mb-2">Password</label>
-            <input
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              className="w-full px-4 py-2 bg-input text-foreground placeholder-muted-foreground rounded-lg border border-border focus:outline-none focus:ring-2 focus:ring-primary"
-              placeholder="••••••••"
-            />
-          </div>
+          {/* OTP Section - appears below email after step 1 for BOTH user & seller */}
+          {step === "otp" && (
+            <div className="bg-primary/5 p-3 rounded-lg border border-primary/20 space-y-2 animate-in slide-in-from-top-1 -mt-2">
+              <div className="flex justify-between items-center px-1">
+                <label className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                  Verification Code
+                </label>
+                <button
+                  type="button"
+                  onClick={() => { setStep("login"); setOtp("") }}
+                  className="text-[10px] text-primary hover:underline font-medium"
+                >
+                  Change
+                </button>
+              </div>
+              <input
+                type="text"
+                value={otp}
+                maxLength={6}
+                disabled={loading}
+                autoFocus
+                onChange={(e) => setOtp(e.target.value.replace(/\D/g, ""))}
+                className="w-full px-3 py-1.5 bg-input text-foreground placeholder-muted-foreground rounded border border-border focus:outline-none focus:ring-1 focus:ring-primary text-center text-xl font-bold tracking-[8px] disabled:opacity-50"
+                placeholder="000000"
+              />
+              <p className="text-[10px] text-muted-foreground text-center">
+                Enter code sent to <strong>{email}</strong>
+              </p>
+            </div>
+          )}
+
+          {/* Password Field */}
+          {step === "login" && (
+            <div>
+              <div className="flex justify-between items-center mb-2">
+                <label className="block text-sm font-semibold text-foreground">Password</label>
+                {!isSeller && (
+                  <Link href="/forgot-password" className="text-xs text-primary hover:underline">
+                    Forgot Password?
+                  </Link>
+                )}
+              </div>
+              <input
+                type="password"
+                value={password}
+                disabled={loading}
+                onChange={(e) => setPassword(e.target.value)}
+                className="w-full px-4 py-2 bg-input text-foreground placeholder-muted-foreground rounded-lg border border-border focus:outline-none focus:ring-2 focus:ring-primary disabled:opacity-50"
+                placeholder="••••••••"
+              />
+            </div>
+          )}
 
           <button
             type="submit"
-            className="w-full bg-primary text-primary-foreground py-2 rounded-lg font-semibold hover:opacity-90 transition-opacity"
+            disabled={loading || (step === "otp" && otp.length < 6)}
+            className="w-full bg-primary text-primary-foreground py-2 rounded-lg font-semibold hover:opacity-90 transition-opacity disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
           >
-            {isSeller ? "Login to Dashboard" : "Sign In"}
+            {loading ? (
+              <><Loader2 size={16} className="animate-spin" /> Please wait...</>
+            ) : step === "login" ? "Get OTP" : "Verify & Sign In"}
           </button>
         </form>
 
@@ -113,7 +191,6 @@ export default function LoginPage() {
               Sign up as a Seller
             </Link>
           </div>
-
         </div>
 
         <div className="text-center mt-6 pt-4 border-t border-border">

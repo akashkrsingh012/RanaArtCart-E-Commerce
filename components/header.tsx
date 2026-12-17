@@ -44,17 +44,15 @@ export default function Header({ cartOpen, onCartToggle }: HeaderProps) {
   return (
     <>
       {/* Top info bar - Premium dark accent */}
-      <div className="bg-[#2A2A2A] text-white text-xs tracking-wide py-2 px-4 transition-colors duration-300">
+      <div className="bg-[#2A2A2A] text-white text-xs tracking-wide py-1.5 px-4 transition-colors duration-300">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <div className="flex items-center gap-4">
-            <div className="flex items-center gap-1.5 opacity-90 hover:opacity-100 transition-opacity cursor-default">
-              <MapPin size={13} className="text-orange-400" />
-              <span>Free shipping on orders above ₹999</span>
-            </div>
+          <div className="hidden sm:flex items-center gap-1.5 opacity-90 hover:opacity-100 transition-opacity cursor-default">
+            <MapPin size={13} className="text-orange-400" />
+            <span>Free shipping on orders above ₹999</span>
           </div>
-          <div className="flex items-center gap-2 opacity-90 hover:opacity-100 transition-opacity">
+          <div className="flex items-center gap-2 opacity-90 hover:opacity-100 transition-opacity mx-auto sm:mx-0">
             <Phone size={13} className="text-orange-400" />
-            <span>Support: +91 6204349055</span>
+            <span>+91 6204349055</span>
           </div>
         </div>
       </div>

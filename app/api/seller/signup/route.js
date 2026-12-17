@@ -5,6 +5,7 @@ import { NextResponse } from "next/server"
 
 import { connectToDatabase } from "@/lib/mongodb"
 import Seller from "@/models/Seller"
+import EmailVerification from "@/models/EmailVerification"
 import { hashPassword, createAccessToken, createRefreshToken } from "@/lib/auth"
 
 export async function POST(request) {
@@ -16,6 +17,16 @@ export async function POST(request) {
     }
 
     await connectToDatabase()
+
+    // Enforce email verification
+    const verification = await EmailVerification.findOne({
+      email: email.trim().toLowerCase(),
+      isVerified: true
+    })
+
+    if (!verification) {
+      return NextResponse.json({ error: "Please verify your email first." }, { status: 403 })
+    }
 
     // Check if seller already exists
     const existing = await Seller.findOne({ email: email.trim().toLowerCase() })
@@ -35,9 +46,13 @@ export async function POST(request) {
       businessName,
       businessDescription,
       category,
+      isEmailVerified: true, // Mark seller email as verified
     })
 
     await seller.save()
+
+    // Clean up verification record
+    await EmailVerification.deleteOne({ email: email.trim().toLowerCase() })
 
     // Return success without login (Approval required)
     return NextResponse.json({ success: true }, { status: 201 })

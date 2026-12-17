@@ -123,21 +123,21 @@ function PaymentContent() {
     ]
 
     return (
-        <div className="min-h-screen bg-neutral-50 py-12 px-4 sm:px-6 lg:px-8">
+        <div className="min-h-screen bg-neutral-50 py-8 px-4 sm:px-6 lg:px-8">
             <div className="max-w-5xl mx-auto">
                 {/* Header */}
-                <div className="mb-8 text-center">
-                    <h1 className="text-3xl font-bold text-neutral-900 mb-2">Secure Payment</h1>
+                <div className="mb-6 text-center">
+                    <h1 className="text-2xl sm:text-3xl font-bold text-neutral-900 mb-2">Secure Payment</h1>
                     <p className="text-neutral-500 flex items-center justify-center gap-2">
                         <ShieldCheck size={16} className="text-green-600" />
                         SSL Encrypted Transaction
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div className="flex flex-col lg:grid lg:grid-cols-3 gap-6 md:gap-8">
                     {/* Payment Options */}
                     <div className="lg:col-span-2 space-y-4">
-                        <h2 className="text-xl font-semibold text-neutral-800 mb-4 px-1">Select Payment Method</h2>
+                        <h2 className="text-lg sm:text-xl font-semibold text-neutral-800 mb-4 px-1">Select Payment Method</h2>
 
                         <div className="space-y-3">
                             {paymentMethods.map((method) => (

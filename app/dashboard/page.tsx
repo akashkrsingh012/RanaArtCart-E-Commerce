@@ -38,8 +38,8 @@ export default function DashboardPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <div className="max-w-4xl mx-auto px-4 py-12">
-        <h1 className="text-3xl font-bold text-foreground mb-8">My Dashboard</h1>
+      <div className="max-w-4xl mx-auto px-4 py-6 sm:py-12">
+        <h1 className="text-2xl sm:text-3xl font-bold text-foreground mb-6 sm:mb-8">My Dashboard</h1>
 
         {/* User Info */}
         <div className="bg-card rounded-lg border border-border p-6 mb-8">
@@ -102,7 +102,7 @@ export default function DashboardPage() {
         )}
 
         {/* Quick Links */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4 mb-6 sm:mb-8">
           <Link
             href="/orders"
             className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-shadow cursor-pointer"

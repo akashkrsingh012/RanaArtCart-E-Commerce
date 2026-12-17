@@ -1,0 +1,3 @@
+{
+  "/api/auth/seller/login/otp/route": "app/api/auth/seller/login/otp/route.js"
+}

@@ -49,11 +49,11 @@ export default function OrdersPage() {
   }
 
   return (
-    <div className="min-h-screen bg-background py-8 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-background py-6 px-4 sm:px-6 lg:px-8">
       <div className="max-w-4xl mx-auto">
-        <div className="flex items-center justify-between mb-8">
-          <h1 className="text-3xl font-bold">My Orders</h1>
-          <Link href="/" className="text-primary hover:underline">
+        <div className="flex items-center justify-between mb-6">
+          <h1 className="text-2xl sm:text-3xl font-bold">My Orders</h1>
+          <Link href="/" className="text-primary hover:underline text-sm sm:text-base">
             Continue Shopping
           </Link>
         </div>
@@ -74,10 +74,10 @@ export default function OrdersPage() {
           <div className="space-y-6">
             {orders.map((order) => (
               <div key={order._id || Math.random()} className="bg-card rounded-lg border border-border overflow-hidden shadow-sm">
-                <div className="p-4 bg-muted/30 border-b border-border flex flex-col sm:flex-row justify-between gap-4">
+                <div className="p-3 sm:p-4 bg-muted/30 border-b border-border flex flex-col sm:flex-row justify-between gap-3 sm:gap-4">
                   <div>
-                    <p className="text-sm text-muted-foreground">Order ID</p>
-                    <p className="font-mono text-sm font-medium">{order._id}</p>
+                    <p className="text-xs text-muted-foreground">Order ID</p>
+                    <p className="font-mono text-xs sm:text-sm font-medium truncate max-w-[180px] sm:max-w-none">{order._id?.slice(-12)}</p>
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Date</p>

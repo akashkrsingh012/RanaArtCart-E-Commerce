@@ -31,6 +31,7 @@ function CheckoutContent() {
     const [error, setError] = useState<string | null>(null)
     const [buyNowItem, setBuyNowItem] = useState<SingleProduct | null>(null)
     const [initializing, setInitializing] = useState(!!buyNowProductId)
+    const [fetchingLocation, setFetchingLocation] = useState(false)
 
     const [formData, setFormData] = useState({
         name: user?.name || "",
@@ -77,6 +78,34 @@ function CheckoutContent() {
 
         fetchBuyNowProduct()
     }, [buyNowProductId])
+
+    // PIN Code Autofill Logic
+    useEffect(() => {
+        const fetchLocation = async () => {
+            if (formData.zip.length === 6) {
+                setFetchingLocation(true)
+                try {
+                    const res = await fetch(`https://api.postalpincode.in/pincode/${formData.zip}`)
+                    const data = await res.json()
+
+                    if (data[0].Status === "Success") {
+                        const postOffice = data[0].PostOffice[0]
+                        setFormData(prev => ({
+                            ...prev,
+                            city: postOffice.District,
+                            state: postOffice.State
+                        }))
+                    }
+                } catch (error) {
+                    console.error("Error fetching PIN code data:", error)
+                } finally {
+                    setFetchingLocation(false)
+                }
+            }
+        }
+
+        fetchLocation()
+    }, [formData.zip])
 
     // Determine actual items to checkout (Cart vs Buy Now)
     const actualItems = buyNowItem ? [buyNowItem] : cartItems
@@ -164,11 +193,11 @@ function CheckoutContent() {
     }
 
     return (
-        <div className="min-h-screen bg-background py-8 px-4 sm:px-6 lg:px-8">
+        <div className="min-h-screen bg-background py-6 px-4 sm:px-6 lg:px-8">
             <div className="max-w-4xl mx-auto">
-                <h1 className="text-3xl font-bold mb-8">Checkout</h1>
+                <h1 className="text-2xl sm:text-3xl font-bold mb-6 md:mb-8">Checkout</h1>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
                     {/* Order Summary */}
                     <div className="space-y-6">
                         <div className="bg-card rounded-lg border border-border p-6 shadow-sm">
@@ -251,14 +280,23 @@ function CheckoutContent() {
 
                                 <div className="grid grid-cols-2 gap-4">
                                     <div className="space-y-2">
-                                        <label htmlFor="city" className="text-sm font-medium">City</label>
-                                        <input
-                                            id="city"
-                                            required
-                                            className="w-full px-3 py-2 border border-input rounded-md bg-background"
-                                            value={formData.city}
-                                            onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                                        />
+                                        <label htmlFor="zip" className="text-sm font-medium">PIN Code</label>
+                                        <div className="relative">
+                                            <input
+                                                id="zip"
+                                                required
+                                                maxLength={6}
+                                                placeholder="6-digit PIN"
+                                                className={`w-full px-3 py-2 border border-input rounded-md bg-background ${fetchingLocation ? "opacity-70 animate-pulse" : ""}`}
+                                                value={formData.zip}
+                                                onChange={(e) => setFormData({ ...formData, zip: e.target.value.replace(/\D/g, "") })}
+                                            />
+                                            {fetchingLocation && (
+                                                <div className="absolute right-3 top-1/2 -translate-y-1/2">
+                                                    <Loader2 size={16} className="animate-spin text-primary" />
+                                                </div>
+                                            )}
+                                        </div>
                                     </div>
                                     <div className="space-y-2">
                                         <label htmlFor="state" className="text-sm font-medium">State</label>
@@ -274,13 +312,13 @@ function CheckoutContent() {
 
                                 <div className="grid grid-cols-2 gap-4">
                                     <div className="space-y-2">
-                                        <label htmlFor="zip" className="text-sm font-medium">PIN Code</label>
+                                        <label htmlFor="city" className="text-sm font-medium">City</label>
                                         <input
-                                            id="zip"
+                                            id="city"
                                             required
                                             className="w-full px-3 py-2 border border-input rounded-md bg-background"
-                                            value={formData.zip}
-                                            onChange={(e) => setFormData({ ...formData, zip: e.target.value })}
+                                            value={formData.city}
+                                            onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                                         />
                                     </div>
                                     <div className="space-y-2">

@@ -1,41 +1,202 @@
-[00:00:00.695] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:00.775] Server  WARN     ⚠ Duplicate page detected. app/admin/(protected)/dashboard/page.jsx and app/admin/(protected)/dashboard/page.tsx resolve to /admin/dashboard
-[00:00:00.775] Server  WARN     ⚠ Duplicate page detected. app/admin/(protected)/dashboard/page.jsx and app/admin/(protected)/dashboard/page.tsx resolve to /admin/dashboard
-[00:00:00.775] Server  LOG      ✓ Ready in 611ms
-[00:00:10.639] Server  WARN     ⚠ Cross origin request detected from 172.16.87.201 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
-Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
-[00:00:10.822] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:10.822] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:10.822] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://172.16.87.201:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816490112}
-[00:00:11.073] Server  LOG     API/Products: Fetching products... ""
-[00:00:11.114] Server  LOG     Seller/Me: Access Token verified.
-[00:00:11.220] Browser WARN    Session check failed {}
-[00:00:59.894] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
-[00:00:59.894] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://172.16.87.201:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816539184}
-[00:01:52.117] Server  LOG     Seller/Me: Access Token verified.
-[00:01:52.401] Server  LOG     Seller/Me: Access Token verified.
-[00:01:52.402] Server  LOG     Seller/Me: Access Token verified.
-[00:01:52.467] Server  LOG     API/Products: Fetching products... "sellerId=693faff2a91595a7053d1fbe"
-[00:01:52.471] Server  LOG     API/Products: Fetching products... "sellerId=693faff2a91595a7053d1fbe"
-[00:01:52.494] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/seller/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/seller/dashboard","o":"http://172.16.87.201:3000/seller/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816591784}
-[00:02:04.648] Server  LOG     Seller/Me: Access Token verified.
-[00:02:04.651] Server  LOG     Seller/Me: Access Token verified.
-[00:02:04.717] Server  LOG     API/Products: Fetching products... "sellerId=693faff2a91595a7053d1fbe"
-[00:02:04.722] Server  LOG     API/Products: Fetching products... "sellerId=693faff2a91595a7053d1fbe"
-[00:02:04.740] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://172.16.87.201:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816604029}
-[00:02:11.150] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/seller/products/new color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products/new","o":"http://172.16.87.201:3000/seller/products/new","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816610439}
-[00:03:07.473] Server  LOG     Starting product creation...
-[00:03:07.483] Server  LOG     Form data received: {}
-[00:03:07.483] Server  LOG     Image converted to Base64.
-[00:03:07.483] Server  LOG     DB connected.
-[00:03:07.560] Server  LOG     Creating product in DB...
-[00:03:07.988] Server  LOG     Product created: {}
-[00:03:26.798] Server  LOG     Seller/Me: Access Token verified.
-[00:03:26.800] Server  LOG     Seller/Me: Access Token verified.
-[00:03:26.860] Server  LOG     API/Products: Fetching products... "sellerId=693faff2a91595a7053d1fbe"
-[00:03:26.869] Server  LOG     API/Products: Fetching products... "sellerId=693faff2a91595a7053d1fbe"
-[00:03:26.892] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://172.16.87.201:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816686180}
-[00:03:31.991] Server  LOG     API/Products: Fetching products... ""
-[00:03:31.994] Server  LOG     API/Products: Fetching products... ""
-[00:03:32.086] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://172.16.87.201:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816691373}
-[00:03:41.381] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://172.16.87.201:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://172.16.87.201:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765816700670}
+[00:00:00.407] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:00.478] Server  LOG      ✓ Ready in 372ms
+[00:00:02.101] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:02.116] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:02.250] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:02.251] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:02.251] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:00:02.296] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:02.296] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:02.296] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:00:02.486] Server  LOG     API/Products: Fetching products... ""
+[00:00:02.516] Server  LOG     API/Products: Fetching products... ""
+[00:00:02.625] Browser WARN    Session check failed {}
+[00:00:02.638] Browser WARN    Session check failed {}
+[00:00:04.486] Server  LOG     API/Products: Fetching products... ""
+[00:00:12.344] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:12.354] Server  LOG     API/Products: Fetching products... ""
+[00:00:12.466] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:12.466] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:12.466] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:00:12.466] Browser WARN    Session check failed {}
+[00:01:22.756] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:01:22.756] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/login color: rgb(120, 120, 120) color: inherit {"dp":"/seller/login","o":"http://localhost:3000/seller/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:01:27.887] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/register color: rgb(120, 120, 120) color: inherit {"dp":"/seller/register","o":"http://localhost:3000/seller/register","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:02:19.685] Server  LOG     
+
+[SIGNUP OTP] Email: akash123@gmail.com | Code: 605150
+
+
+[00:02:23.740] Server  LOG     Message sent: <19c98ae9-a9b6-a336-164a-f325ee14020a@gmail.com>
+[00:03:16.391] Server  LOG     
+
+[SIGNUP OTP] Email: aksinghkatariya55@gmail.com | Code: 359034
+
+
+[00:03:20.768] Server  LOG     Message sent: <9a9b6a25-6c02-bbd0-ad3c-aa42366bac21@gmail.com>
+[00:03:42.441] Server  LOG     
+
+[SIGNUP OTP] Email: aksinghkatariya55@gmail.com | Code: 366091
+
+
+[00:03:46.236] Server  LOG     Message sent: <e204b167-873a-f92e-c62e-8012f8f9b70d@gmail.com>
+[00:04:27.926] Server  LOG     API/Products: Fetching products... ""
+[00:04:27.931] Server  LOG     API/Products: Fetching products... ""
+[00:04:28.029] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:04:39.943] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:04:40.111] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:04:44.012] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:05:38.350] Server  LOG     API/Products: Fetching products... ""
+[00:05:38.356] Server  LOG     API/Products: Fetching products... ""
+[00:05:38.459] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:05:43.021] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:05:43.021] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:05:47.356] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/register color: rgb(120, 120, 120) color: inherit {"dp":"/seller/register","o":"http://localhost:3000/seller/register","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:05:54.388] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:05:54.388] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:05:56.231] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:10:49.620] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:12:07.773] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:12:09.865] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:12:39.131] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/admin/login color: rgb(120, 120, 120) color: inherit {"dp":"/admin/login","o":"http://localhost:3000/admin/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:12:47.376] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:14:15.267] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:16:55.566] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:17:38.125] Server  LOG     
+
+[SELLER LOGIN OTP] Email: aksinghkatariya55@gmail.com | Code: 146146
+
+
+[00:17:55.040] Server  LOG     Message sent: <a15d99e5-5960-24e6-c2cc-fe5811f5de5a@gmail.com>
+[00:18:17.203] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:17.304] Server  LOG     Seller/Me: Access Token verified.
+[00:18:17.311] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:18:17.371] Browser WARN    Session check failed {}
+[00:18:17.371] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:17.371] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/dashboard","route":"/seller/dashboard"}
+[00:18:17.371] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/seller/dashboard","o":"http://localhost:3000/seller/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:17.567] Browser ERROR   Error fetching stats: {}
+[00:18:26.490] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:26.645] Browser WARN    Session check failed {}
+[00:18:26.645] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:26.645] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/orders","route":"/seller/orders"}
+[00:18:26.645] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/orders color: rgb(120, 120, 120) color: inherit {"dp":"/seller/orders","o":"http://localhost:3000/seller/orders","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:30.498] Server  LOG     API/Products: Fetching products... ""
+[00:18:30.504] Server  LOG     API/Products: Fetching products... ""
+[00:18:30.604] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:18:30.604] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:34.203] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:41.374] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/register color: rgb(120, 120, 120) color: inherit {"dp":"/seller/register","o":"http://localhost:3000/seller/register","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:47.227] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:47.882] Server  LOG     API/Products: Fetching products... ""
+[00:18:47.885] Server  LOG     API/Products: Fetching products... ""
+[00:18:47.992] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:48.803] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/orders color: rgb(120, 120, 120) color: inherit {"dp":"/seller/orders","o":"http://localhost:3000/seller/orders","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:52.039] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:52.089] Server  LOG     Seller/Me: Access Token verified.
+[00:18:52.102] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:18:52.230] Browser WARN    Session check failed {}
+[00:18:52.230] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:52.230] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/dashboard","route":"/seller/dashboard"}
+[00:18:52.230] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/seller/dashboard","o":"http://localhost:3000/seller/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:52.230] Browser ERROR   Error fetching stats: {}
+[00:18:53.910] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:54.082] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:54.082] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/orders","route":"/seller/orders"}
+[00:18:54.082] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/orders color: rgb(120, 120, 120) color: inherit {"dp":"/seller/orders","o":"http://localhost:3000/seller/orders","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:54.082] Browser WARN    Session check failed {}
+[00:18:55.836] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:55.885] Server  LOG     Seller/Me: Access Token verified.
+[00:18:55.899] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:18:56.024] Browser WARN    Session check failed {}
+[00:18:56.024] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:56.024] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/dashboard","route":"/seller/dashboard"}
+[00:18:56.024] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/seller/dashboard","o":"http://localhost:3000/seller/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:18:56.024] Browser ERROR   Error fetching stats: {}
+[00:18:57.552] Server  LOG     Seller/Me: Access Token verified.
+[00:18:57.565] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:18:57.569] Server  LOG     Seller/Me: Access Token verified.
+[00:18:57.583] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:18:57.651] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:18:57.651] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:00.521] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products/new color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products/new","o":"http://localhost:3000/seller/products/new","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:39.725] Server  LOG     Starting product creation...
+[00:19:39.733] Server  LOG     Form data received: {}
+[00:19:39.734] Server  LOG     Image converted to Base64.
+[00:19:39.734] Server  LOG     DB connected.
+[00:19:39.737] Server  LOG     Creating product in DB...
+[00:19:39.743] Server  LOG     Product created: {}
+[00:19:39.798] Server  LOG     Seller/Me: Access Token verified.
+[00:19:39.809] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:19:39.811] Server  LOG     Seller/Me: Access Token verified.
+[00:19:39.829] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:19:39.897] Browser LOG     [CursorBrowser] Dialog suppressed: alert - Product created successfully!
+[00:19:39.897] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:44.112] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/categories color: rgb(120, 120, 120) color: inherit {"dp":"/seller/categories","o":"http://localhost:3000/seller/categories","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:47.020] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/users color: rgb(120, 120, 120) color: inherit {"dp":"/seller/users","o":"http://localhost:3000/seller/users","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:49.115] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/settings color: rgb(120, 120, 120) color: inherit {"dp":"/seller/settings","o":"http://localhost:3000/seller/settings","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:54.546] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/categories color: rgb(120, 120, 120) color: inherit {"dp":"/seller/categories","o":"http://localhost:3000/seller/categories","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:55.215] Server  LOG     Seller/Me: Access Token verified.
+[00:19:55.223] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:19:55.226] Server  LOG     Seller/Me: Access Token verified.
+[00:19:55.243] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:19:55.308] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:19:58.074] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products/new color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products/new","o":"http://localhost:3000/seller/products/new","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:39.506] Server  LOG     Starting product creation...
+[00:20:39.510] Server  LOG     Form data received: {}
+[00:20:39.511] Server  LOG     Image converted to Base64.
+[00:20:39.511] Server  LOG     DB connected.
+[00:20:39.513] Server  LOG     Creating product in DB...
+[00:20:39.518] Server  LOG     Product created: {}
+[00:20:39.570] Server  LOG     Seller/Me: Access Token verified.
+[00:20:39.579] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:20:39.580] Server  LOG     Seller/Me: Access Token verified.
+[00:20:39.599] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:20:39.669] Browser LOG     [CursorBrowser] Dialog suppressed: alert - Product created successfully!
+[00:20:39.669] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:42.580] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/categories color: rgb(120, 120, 120) color: inherit {"dp":"/seller/categories","o":"http://localhost:3000/seller/categories","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:44.675] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/users color: rgb(120, 120, 120) color: inherit {"dp":"/seller/users","o":"http://localhost:3000/seller/users","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:45.964] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/categories color: rgb(120, 120, 120) color: inherit {"dp":"/seller/categories","o":"http://localhost:3000/seller/categories","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:51.272] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/users color: rgb(120, 120, 120) color: inherit {"dp":"/seller/users","o":"http://localhost:3000/seller/users","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:53.364] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/categories color: rgb(120, 120, 120) color: inherit {"dp":"/seller/categories","o":"http://localhost:3000/seller/categories","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:54.874] Server  LOG     Seller/Me: Access Token verified.
+[00:20:54.882] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:20:54.883] Server  LOG     Seller/Me: Access Token verified.
+[00:20:54.904] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:20:54.969] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:20:56.246] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:56.397] Browser WARN    Session check failed {}
+[00:20:56.397] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:56.397] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/orders","route":"/seller/orders"}
+[00:20:56.397] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/orders color: rgb(120, 120, 120) color: inherit {"dp":"/seller/orders","o":"http://localhost:3000/seller/orders","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:21:18.070] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:18.116] Server  LOG     Seller/Me: Access Token verified.
+[00:21:18.138] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:21:18.243] Browser WARN    Session check failed {}
+[00:21:18.243] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:18.243] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/products","route":"/seller/products"}
+[00:21:18.243] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:21:22.664] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:21:22.664] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/categories color: rgb(120, 120, 120) color: inherit {"dp":"/seller/categories","o":"http://localhost:3000/seller/categories","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:21:26.417] Server  LOG     Seller/Me: Access Token verified.
+[00:21:26.425] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:21:26.428] Server  LOG     Seller/Me: Access Token verified.
+[00:21:26.445] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:21:26.513] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:21:35.475] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:35.628] Browser WARN    Session check failed {}
+[00:21:35.628] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:35.628] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/orders","route":"/seller/orders"}
+[00:21:35.628] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/orders color: rgb(120, 120, 120) color: inherit {"dp":"/seller/orders","o":"http://localhost:3000/seller/orders","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:21:49.688] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:49.734] Server  LOG     Seller/Me: Access Token verified.
+[00:21:49.756] Server  LOG     API/Products: Fetching products... "sellerId=6b238fef6128487ec65a3239"
+[00:21:49.877] Browser WARN    Session check failed {}
+[00:21:49.877] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:49.877] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/products","route":"/seller/products"}
+[00:21:49.877] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/products color: rgb(120, 120, 120) color: inherit {"dp":"/seller/products","o":"http://localhost:3000/seller/products","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view
+[00:22:16.579] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:16.732] Browser WARN    Session check failed {}
+[00:22:16.732] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:22:16.732] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/seller/orders","route":"/seller/orders"}
+[00:22:16.732] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/seller/orders color: rgb(120, 120, 120) color: inherit {"dp":"/seller/orders","o":"http://localhost:3000/seller/orders","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3"} /_vercel/insights/view

@@ -13,11 +13,18 @@ const SellerSchema = new mongoose.Schema(
     rating: { type: Number, default: 0 },
     totalOrders: { type: Number, default: 0 },
     isApproved: { type: Boolean, default: false },
+    otp: { type: String },
+    otpExpires: { type: Date },
+    isEmailVerified: { type: Boolean, default: false },
   },
   { timestamps: true }
 )
 
 export default mongoose.models.Seller || mongoose.model("Seller", SellerSchema)
+
+
+
+
 
 
 

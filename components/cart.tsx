@@ -115,7 +115,7 @@ export default function Cart({ onClose }: CartProps) {
 
   return (
     <div className="fixed inset-0 bg-black/50 flex justify-end z-50">
-      <div className="bg-card w-full max-w-md h-full overflow-y-auto flex flex-col">
+      <div className="bg-card w-full sm:max-w-md h-full overflow-y-auto flex flex-col">
         {/* Header */}
         <div className="sticky top-0 flex items-center justify-between p-4 border-b border-border bg-card">
           <h2 className="text-xl font-bold text-foreground">

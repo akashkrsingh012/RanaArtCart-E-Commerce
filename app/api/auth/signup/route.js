@@ -4,6 +4,7 @@ import { NextResponse } from "next/server"
 
 import { connectToDatabase } from "@/lib/mongodb"
 import User from "@/models/User"
+import EmailVerification from "@/models/EmailVerification"
 import { hashPassword } from "@/lib/auth"
 
 export async function POST(request) {
@@ -16,6 +17,16 @@ export async function POST(request) {
 
     await connectToDatabase()
 
+    // Enforce email verification
+    const verification = await EmailVerification.findOne({
+      email: email.toLowerCase(),
+      isVerified: true
+    })
+
+    if (!verification) {
+      return NextResponse.json({ error: "Please verify your email first." }, { status: 403 })
+    }
+
     const existing = await User.findOne({ email: email.toLowerCase() })
     if (existing) {
       return NextResponse.json({ error: "Email already in use." }, { status: 409 })
@@ -26,9 +37,13 @@ export async function POST(request) {
       name,
       email: email.toLowerCase(),
       password: passwordHash,
+      isVerified: true, // Mark user as verified
     })
 
-    await user.save() // first insert auto-creates DB/collection in Atlas
+    await user.save()
+
+    // Clean up verification record
+    await EmailVerification.deleteOne({ email: email.toLowerCase() })
 
     return NextResponse.json({ message: "User created" }, { status: 201 })
   } catch (error) {

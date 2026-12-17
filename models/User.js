@@ -6,6 +6,11 @@ const UserSchema = new mongoose.Schema(
     email: { type: String, required: true, unique: true, lowercase: true, index: true },
     password: { type: String, required: true },
     wishlist: [{ type: mongoose.Schema.Types.ObjectId, ref: "Product" }],
+    otp: { type: String },
+    otpExpires: { type: Date },
+    resetToken: { type: String },
+    resetTokenExpires: { type: Date },
+    isVerified: { type: Boolean, default: false },
   },
   { timestamps: true }
 )
